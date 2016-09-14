@@ -1,5 +1,7 @@
 # Proposed tasks for the project
 
+Each task should be performed and the procedure and results documented on the [Results](Results) page
+
 1. Load and run the sample code for the LCD and Touchscreen
 1. Load and run the sample code for the DataLogger board
   - note whether the sample code includes a real time stamp in the recorded logs
