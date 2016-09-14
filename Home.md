@@ -26,4 +26,4 @@ Some of the decisions that need to be made include:
   - explicit log call - e.g. LOG(message) - single message
   - autolog parameter - e.g. LOGSubscribe(battery voltage) - log the voltage every robot iteration 
 
-
+### Go to the [Tasks](Tasks) page to see the proposed task list
