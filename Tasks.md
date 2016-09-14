@@ -23,3 +23,14 @@
     - create a 20 iteration loop that uses these byte arrays as input to the parser
     - you should end up with 20 entries in the log, with time stamps and containing the correct messages
 1. Implement code to receive data from the RoboRIO on the chosen interface according to the defined protocol
+1. Create a new logging class on the RoboRIO that implements the simplest logging API
+1. Create a robot program that uses this logging API to send 5 different messages to the data logger
+  - TEST:
+    - did the 5 messages appear in the logging file, with the correct time stamps
+1. Add the subscribed logging API
+1. Create a robot program that uses the subscribed API to log some data
+  - TEST:
+    - did the subscribed data get correctly logged?
+    - did the original data also get logged?
+
+To Be Continued...
