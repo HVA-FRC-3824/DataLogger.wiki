@@ -1,6 +1,4 @@
-# Tasks
-
-These are the proposed tasks for the project
+# These are the proposed tasks for the project
 
 1. Load and run the sample code for the LCD and Touchscreen
 1. Load and run the sample code for the DataLogger board
